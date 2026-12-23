@@ -1,0 +1,8 @@
+// 端末の入出力を UTF-8 にして、日本語のデータを正しく受け取る
+Do ##class(%SYS.NLS.Device).SetIO("UTF8")
+// ^Order グローバルのサンプルデータ
+Do ##class(Demo.Legacy.OrderUtil).Add(1001, "山田商店", 12000)
+Do ##class(Demo.Legacy.OrderUtil).Add(1002, "佐藤食品", 8500)
+Do ##class(Demo.Legacy.OrderUtil).Add(1003, "鈴木工業", 43000)
+Write "^Order: ", $Order(^Order(""), -1) - 1000, " rows",!
+Halt

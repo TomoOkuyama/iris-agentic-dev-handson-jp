@@ -1,0 +1,4 @@
+Set sc = ##class(Config.NLS.Locales).Install("jpuw")
+If 'sc Do $System.Status.DisplayError(sc) Do $System.Process.Terminate(,1)
+Write "locale jpuw installed",!
+Halt

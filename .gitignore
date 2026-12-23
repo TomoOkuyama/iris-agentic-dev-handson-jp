@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.claude/settings.local.json
+# 作業用の指示（内部向け）
+CLAUDE.md
+.claude/
+*.local.json
+
+# 記事の原稿と画像は、当面は公開しない（本文は開発者コミュニティで読んでもらう）
+articles/
+images/
+# 作業用メモ（内部向け）
+docs/

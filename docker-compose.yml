@@ -1,0 +1,22 @@
+# 連載「iris-agentic-dev 入門」用の IRIS 環境
+# 使い方は README.md を参照してください。
+name: iad-handson
+
+services:
+  iris:
+    build:
+      context: .
+      dockerfile: iris/Dockerfile
+    image: iad-handson-iris:2026.3
+    container_name: iad-handson-iris
+    # 起動時に、組み込みユーザー（_SYSTEM など）のパスワードを .env の IRIS_PASSWORD に変更します
+    command: --password-file /run/secrets/iris_password
+    secrets:
+      - iris_password
+    ports:
+      # 管理ポータルと Atelier REST API（iad はここに接続します）
+      - "${IRIS_WEB_PORT:-52773}:52773"
+
+secrets:
+  iris_password:
+    environment: IRIS_PASSWORD

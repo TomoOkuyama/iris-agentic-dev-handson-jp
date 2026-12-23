@@ -1,0 +1,9 @@
+Do ##class(%SYS.NLS.Device).SetIO("UTF8")
+Do ##class(Demo.Order).%KillExtent(),##class(Demo.Customer).%KillExtent()
+Set c1=##class(Demo.Customer).%New(),c1.Name="山田商店",c1.Region="関東" Do c1.%Save()
+Set c2=##class(Demo.Customer).%New(),c2.Name="佐藤食品",c2.Region="関西" Do c2.%Save()
+Set c3=##class(Demo.Customer).%New(),c3.Name="鈴木工業",c3.Region="東海" Do c3.%Save()
+Set c4=##class(Demo.PremiumCustomer).%New(),c4.Name="高橋物産",c4.Region="関東",c4.Rank="Gold",c4.Points=1200 Do c4.%Save()
+For i=1:1:6 { Set o=##class(Demo.Order).%New(),o.Customer=$Case(i,1:c1,2:c2,3:c1,4:c3,5:c4,:c2),o.Amount=$Case(i,1:12000,2:8500,3:30000,4:43000,5:65000,:4200),o.OrderDate=$ZDateH("2026-12-"_(14+i),3) Do o.%Save() }
+Set rs=##class(%SQL.Statement).%ExecDirect(,"SELECT COUNT(*) FROM Demo.""Order""") Do rs.%Next() Write "Demo.Order: ",rs.%GetData(1)," rows",!
+Halt
