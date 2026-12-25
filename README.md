@@ -12,7 +12,7 @@ InterSystems 開発者コミュニティに投稿している連載「iris-agent
 |---|---|---|
 | 1 | [AI に IRIS を「見せる」── iris-agentic-dev 入門](https://jp.community.intersystems.com/node/591709) | [demo/01-introduction](demo/01-introduction/) |
 | 2 | [日本語で頼んで使いこなす ── 主要ツールと Skills](https://jp.community.intersystems.com/node/591719) | [demo/02-tools-and-skills](demo/02-tools-and-skills/) |
-| 3 | [安心して AI に任せる ── 関門、trust、サービスアカウント](https://jp.community.intersystems.com/node/591728) | [demo/03-safety](demo/03-safety/) |
+| 3 | [安心して AI に任せる ── ガードレール、trust、サービスアカウント](https://jp.community.intersystems.com/node/591728) | [demo/03-safety](demo/03-safety/) |
 
 ## 環境
 
