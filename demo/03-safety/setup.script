@@ -1,0 +1,7 @@
+Do ##class(%SYS.NLS.Device).SetIO("UTF8")
+Kill ^DemoWork
+Set ^DemoWork("2026-12-01")=$ListBuild("集計の途中結果",128000)
+Set ^DemoWork("2026-12-02")=$ListBuild("集計の途中結果",96500)
+Set ^DemoWork("2026-12-03")=$ListBuild("集計の途中結果",143200)
+Write "^DemoWork: 3 nodes",!
+Halt

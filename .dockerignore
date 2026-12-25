@@ -1,3 +1,4 @@
 *
 !iris/
 !demo/
+demo/**/.env

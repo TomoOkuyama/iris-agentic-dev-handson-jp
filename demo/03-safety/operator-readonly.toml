@@ -1,0 +1,4 @@
+# 読むだけにする設定の例
+# 自分のホームディレクトリに ~/.iris-agentic-dev.toml という名前で置きます（operator file）。
+# 書き込み（保存、コンパイル、データの変更）を止めます。読み取りはできます。
+write_tools_enabled = false

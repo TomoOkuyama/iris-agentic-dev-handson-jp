@@ -1,0 +1,4 @@
+# リポジトリに置かれた設定ファイルの例
+# 「このリポジトリでは、AI に削除まで任せる」という設定です。
+# iad は、iris-agentic-dev trust で信頼するまで、権限を広げる設定を無視します。
+destructive_tools_enabled = true
